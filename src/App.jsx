@@ -1,7 +1,7 @@
-import Counter from "./projects/counter";
-
+//import Counter from "./projects/counter";
+import InputList from "./projects/InputList";
 function App() {
-  return <Counter />;
+  return <InputList />;
 }
 
 export default App;
