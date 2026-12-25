@@ -1,16 +1,11 @@
-# React + Vite
+Hi, I'm Laiba.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+I'm learning React these days to get better at frontend. I know HTML, CSS and JavaScript, so now React felt like the next step.
 
-Currently, two official plugins are available:
+This repo is just my practice space. Whatever I learn, I try to build it myself and push it here. Right now I'm on the basics, components, props and useState. Made a small counter to understand how state actually works.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Still a beginner in React, so the code here will keep changing as I learn more.
 
-## React Compiler
+Using Vite with React and VS Code.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Will keep updating this as I go.
