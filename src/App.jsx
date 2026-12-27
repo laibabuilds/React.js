@@ -1,7 +1,9 @@
 //import Counter from "./projects/counter";
-import InputList from "./projects/InputList";
+//import InputList from "./projects/InputList";
+import StudentCards from "./StudentCards";
+
 function App() {
-  return <InputList />;
+  return <StudentCards />;
 }
 
-export default App;
+export default App
